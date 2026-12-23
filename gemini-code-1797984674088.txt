@@ -1,0 +1,3 @@
+bom-manager/
+├── app.py
+└── requirements.txt
